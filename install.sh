@@ -66,6 +66,10 @@ sed "s|__HOME__|$HOME|g" "$DOTFILES/config/claude/settings.json.tpl" > "$HOME/.c
 echo "  generated: ~/.claude/settings.json"
 
 # ─── cmux ─────────────────────────────────────────────
+# リポジトリを開くコマンド ("repo: 〜" / "agent: 〜") はマシンごとに違うため、リンクせずその場で生成する
+python3 "$DOTFILES/config/cmux/gen-repo-commands.py" --no-reload \
+  || echo "  skip: cmux のリポジトリ一覧の生成 (後で: config/cmux/gen-repo-commands.py)"
+
 # 自作サイドバーの選択は cmux.json に持てないため、cmux が起動していれば CLI で選ぶ
 if command -v cmux &>/dev/null && cmux sidebar select status-colors &>/dev/null; then
   echo "  selected: cmux sidebar status-colors"
