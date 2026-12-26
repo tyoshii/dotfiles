@@ -2,6 +2,10 @@
   "$schema": "https://raw.githubusercontent.com/manaflow-ai/cmux/main/web/data/cmux.schema.json",
   "schemaVersion": 1,
 
+  // リポジトリを開くコマンド ("repo: 〜" / "agent: 〜") はマシンごとに違うので git 管理外に置く。
+  // gen-repo-commands.py が生成する (install.sh からも実行される)。
+  "packs": ["~/.config/cmux/repo-commands.local.json"],
+
   // 端末を常にダーク配色にする (背景が暗いので文字色も明るく固定して可読性を確保)
   "app": {
     "appearance": "dark",
@@ -76,64 +80,7 @@
           ]
         }
       }
-    },
-
-    // ---- BEGIN repo-commands (gen-repo-commands.py が自動生成。手で編集しない) ----
-    {"name": "agent: ascure-audit", "description": "~/agents/ascure-audit をホームにして新しいワークスペースを開く", "keywords": ["agent", "agents", "ascure-audit"], "workspace": {"name": "ascure-audit", "cwd": "~/agents/ascure-audit"}},
-    {"name": "agent: secretary", "description": "~/agents/secretary をホームにして新しいワークスペースを開く", "keywords": ["agent", "agents", "secretary"], "workspace": {"name": "secretary", "cwd": "~/agents/secretary"}},
-    {"name": "agent: security", "description": "~/agents/security をホームにして新しいワークスペースを開く", "keywords": ["agent", "agents", "security"], "workspace": {"name": "security", "cwd": "~/agents/security"}},
-    {"name": "repo: agent-hub (tyoshii)", "description": "~/github/tyoshii/agent-hub をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "agent-hub"], "workspace": {"name": "agent-hub", "cwd": "~/github/tyoshii/agent-hub"}},
-    {"name": "repo: agent-hub-wt (tyoshii)", "description": "~/github/tyoshii/agent-hub-wt をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "agent-hub-wt"], "workspace": {"name": "agent-hub-wt", "cwd": "~/github/tyoshii/agent-hub-wt"}},
-    {"name": "repo: almight (CureApp)", "description": "~/github/CureApp/almight をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "almight"], "workspace": {"name": "almight", "cwd": "~/github/CureApp/almight"}},
-    {"name": "repo: apollo-baseball (tyoshii)", "description": "~/github/tyoshii/apollo-baseball をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "apollo-baseball"], "workspace": {"name": "apollo-baseball", "cwd": "~/github/tyoshii/apollo-baseball"}},
-    {"name": "repo: asano-baseball (tyoshii)", "description": "~/github/tyoshii/asano-baseball をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "asano-baseball"], "workspace": {"name": "asano-baseball", "cwd": "~/github/tyoshii/asano-baseball"}},
-    {"name": "repo: ascure (CureApp)", "description": "~/github/CureApp/ascure をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "ascure"], "workspace": {"name": "ascure", "cwd": "~/github/CureApp/ascure"}},
-    {"name": "repo: ascure-audit-agent (CureApp)", "description": "~/github/CureApp/ascure-audit-agent をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "ascure-audit-agent"], "workspace": {"name": "ascure-audit-agent", "cwd": "~/github/CureApp/ascure-audit-agent"}},
-    {"name": "repo: ascure-dr (CureApp)", "description": "~/github/CureApp/ascure-dr をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "ascure-dr"], "workspace": {"name": "ascure-dr", "cwd": "~/github/CureApp/ascure-dr"}},
-    {"name": "repo: ascure-dr-ht (CureApp)", "description": "~/github/CureApp/ascure-dr-ht をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "ascure-dr-ht"], "workspace": {"name": "ascure-dr-ht", "cwd": "~/github/CureApp/ascure-dr-ht"}},
-    {"name": "repo: ascure-dr-portal (CureApp)", "description": "~/github/CureApp/ascure-dr-portal をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "ascure-dr-portal"], "workspace": {"name": "ascure-dr-portal", "cwd": "~/github/CureApp/ascure-dr-portal"}},
-    {"name": "repo: ascure-kansa (CureApp)", "description": "~/github/CureApp/ascure-kansa をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "ascure-kansa"], "workspace": {"name": "ascure-kansa", "cwd": "~/github/CureApp/ascure-kansa"}},
-    {"name": "repo: bakuraku-pdf-fixer (tyoshii)", "description": "~/github/tyoshii/bakuraku-pdf-fixer をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "bakuraku-pdf-fixer"], "workspace": {"name": "bakuraku-pdf-fixer", "cwd": "~/github/tyoshii/bakuraku-pdf-fixer"}},
-    {"name": "repo: bakuraku-workflow-automation (CureApp)", "description": "~/github/CureApp/bakuraku-workflow-automation をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "bakuraku-workflow-automation"], "workspace": {"name": "bakuraku-workflow-automation", "cwd": "~/github/CureApp/bakuraku-workflow-automation"}},
-    {"name": "repo: buenavista-baseball-app (tyoshii)", "description": "~/github/tyoshii/buenavista-baseball-app をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "buenavista-baseball-app"], "workspace": {"name": "buenavista-baseball-app", "cwd": "~/github/tyoshii/buenavista-baseball-app"}},
-    {"name": "repo: buenavista-baseball-web (tyoshii)", "description": "~/github/tyoshii/buenavista-baseball-web をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "buenavista-baseball-web"], "workspace": {"name": "buenavista-baseball-web", "cwd": "~/github/tyoshii/buenavista-baseball-web"}},
-    {"name": "repo: claude-config (tyoshii)", "description": "~/github/tyoshii/claude-config をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "claude-config"], "workspace": {"name": "claude-config", "cwd": "~/github/tyoshii/claude-config"}},
-    {"name": "repo: claude-skills (CureApp)", "description": "~/github/CureApp/claude-skills をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "claude-skills"], "workspace": {"name": "claude-skills", "cwd": "~/github/CureApp/claude-skills"}},
-    {"name": "repo: cochecker-calibrator (CureApp)", "description": "~/github/CureApp/cochecker-calibrator をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "cochecker-calibrator"], "workspace": {"name": "cochecker-calibrator", "cwd": "~/github/CureApp/cochecker-calibrator"}},
-    {"name": "repo: corporation-site (CureApp)", "description": "~/github/CureApp/corporation-site をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "corporation-site"], "workspace": {"name": "corporation-site", "cwd": "~/github/CureApp/corporation-site"}},
-    {"name": "repo: cureapp-my-job-automation (tyoshii)", "description": "~/github/tyoshii/cureapp-my-job-automation をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "cureapp-my-job-automation"], "workspace": {"name": "cureapp-my-job-automation", "cwd": "~/github/tyoshii/cureapp-my-job-automation"}},
-    {"name": "repo: cureapp-sc-website (CureApp)", "description": "~/github/CureApp/cureapp-sc-website をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "cureapp-sc-website"], "workspace": {"name": "cureapp-sc-website", "cwd": "~/github/CureApp/cureapp-sc-website"}},
-    {"name": "repo: cureapp-skills (CureApp)", "description": "~/github/CureApp/cureapp-skills をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "cureapp-skills"], "workspace": {"name": "cureapp-skills", "cwd": "~/github/CureApp/cureapp-skills"}},
-    {"name": "repo: cureboard (CureApp)", "description": "~/github/CureApp/cureboard をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "cureboard"], "workspace": {"name": "cureboard", "cwd": "~/github/CureApp/cureboard"}},
-    {"name": "repo: documents-security-and-privacy (CureApp)", "description": "~/github/CureApp/documents-security-and-privacy をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "documents-security-and-privacy"], "workspace": {"name": "documents-security-and-privacy", "cwd": "~/github/CureApp/documents-security-and-privacy"}},
-    {"name": "repo: dotfiles (tyoshii)", "description": "~/github/tyoshii/dotfiles をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "dotfiles"], "workspace": {"name": "dotfiles", "cwd": "~/github/tyoshii/dotfiles"}},
-    {"name": "repo: dtf-project (CureApp)", "description": "~/github/CureApp/dtf-project をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "dtf-project"], "workspace": {"name": "dtf-project", "cwd": "~/github/CureApp/dtf-project"}},
-    {"name": "repo: findy-hourly-rate (tyoshii)", "description": "~/github/tyoshii/findy-hourly-rate をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "findy-hourly-rate"], "workspace": {"name": "findy-hourly-rate", "cwd": "~/github/tyoshii/findy-hourly-rate"}},
-    {"name": "repo: generative-ai-slackbot (CureApp)", "description": "~/github/CureApp/generative-ai-slackbot をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "generative-ai-slackbot"], "workspace": {"name": "generative-ai-slackbot", "cwd": "~/github/CureApp/generative-ai-slackbot"}},
-    {"name": "repo: herb (CureApp)", "description": "~/github/CureApp/herb をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "herb"], "workspace": {"name": "herb", "cwd": "~/github/CureApp/herb"}},
-    {"name": "repo: infrastructure (CureApp)", "description": "~/github/CureApp/infrastructure をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "infrastructure"], "workspace": {"name": "infrastructure", "cwd": "~/github/CureApp/infrastructure"}},
-    {"name": "repo: inuneko-okoku (inuneko)", "description": "~/github/inuneko/inuneko-okoku をホームにして新しいワークスペースを開く", "keywords": ["repo", "inuneko", "inuneko-okoku"], "workspace": {"name": "inuneko-okoku", "cwd": "~/github/inuneko/inuneko-okoku"}},
-    {"name": "repo: kawaraban (CureApp)", "description": "~/github/CureApp/kawaraban をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "kawaraban"], "workspace": {"name": "kawaraban", "cwd": "~/github/CureApp/kawaraban"}},
-    {"name": "repo: kawasaki-baseball (tyoshii)", "description": "~/github/tyoshii/kawasaki-baseball をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "kawasaki-baseball"], "workspace": {"name": "kawasaki-baseball", "cwd": "~/github/tyoshii/kawasaki-baseball"}},
-    {"name": "repo: kintai (CureApp)", "description": "~/github/CureApp/kintai をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "kintai"], "workspace": {"name": "kintai", "cwd": "~/github/CureApp/kintai"}},
-    {"name": "repo: KKBA-Roster (tyoshii)", "description": "~/github/tyoshii/KKBA-Roster をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "KKBA-Roster"], "workspace": {"name": "KKBA-Roster", "cwd": "~/github/tyoshii/KKBA-Roster"}},
-    {"name": "repo: kkba-web (tyoshii)", "description": "~/github/tyoshii/kkba-web をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "kkba-web"], "workspace": {"name": "kkba-web", "cwd": "~/github/tyoshii/kkba-web"}},
-    {"name": "repo: kyorin-prototype (CureApp)", "description": "~/github/CureApp/kyorin-prototype をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "kyorin-prototype"], "workspace": {"name": "kyorin-prototype", "cwd": "~/github/CureApp/kyorin-prototype"}},
-    {"name": "repo: mokuhyou (CureApp)", "description": "~/github/CureApp/mokuhyou をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "mokuhyou"], "workspace": {"name": "mokuhyou", "cwd": "~/github/CureApp/mokuhyou"}},
-    {"name": "repo: nash2 (CureApp)", "description": "~/github/CureApp/nash2 をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "nash2"], "workspace": {"name": "nash2", "cwd": "~/github/CureApp/nash2"}},
-    {"name": "repo: pdf-dpi-fixer (tyoshii)", "description": "~/github/tyoshii/pdf-dpi-fixer をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "pdf-dpi-fixer"], "workspace": {"name": "pdf-dpi-fixer", "cwd": "~/github/tyoshii/pdf-dpi-fixer"}},
-    {"name": "repo: pdf-dpi-fixer (CureApp)", "description": "~/github/CureApp/pdf-dpi-fixer をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "pdf-dpi-fixer"], "workspace": {"name": "pdf-dpi-fixer", "cwd": "~/github/CureApp/pdf-dpi-fixer"}},
-    {"name": "repo: poc-sandbox (CureApp)", "description": "~/github/CureApp/poc-sandbox をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "poc-sandbox"], "workspace": {"name": "poc-sandbox", "cwd": "~/github/CureApp/poc-sandbox"}},
-    {"name": "repo: sc (CureApp)", "description": "~/github/CureApp/sc をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "sc"], "workspace": {"name": "sc", "cwd": "~/github/CureApp/sc"}},
-    {"name": "repo: sc-qms (CureApp)", "description": "~/github/CureApp/sc-qms をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "sc-qms"], "workspace": {"name": "sc-qms", "cwd": "~/github/CureApp/sc-qms"}},
-    {"name": "repo: scanveil (CureApp)", "description": "~/github/CureApp/scanveil をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "scanveil"], "workspace": {"name": "scanveil", "cwd": "~/github/CureApp/scanveil"}},
-    {"name": "repo: security-ledger (CureApp)", "description": "~/github/CureApp/security-ledger をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "security-ledger"], "workspace": {"name": "security-ledger", "cwd": "~/github/CureApp/security-ledger"}},
-    {"name": "repo: security-pool (CureApp)", "description": "~/github/CureApp/security-pool をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "security-pool"], "workspace": {"name": "security-pool", "cwd": "~/github/CureApp/security-pool"}},
-    {"name": "repo: slack-file-watcher (CureApp)", "description": "~/github/CureApp/slack-file-watcher をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "slack-file-watcher"], "workspace": {"name": "slack-file-watcher", "cwd": "~/github/CureApp/slack-file-watcher"}},
-    {"name": "repo: slack-reacji-relay (CureApp)", "description": "~/github/CureApp/slack-reacji-relay をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "slack-reacji-relay"], "workspace": {"name": "slack-reacji-relay", "cwd": "~/github/CureApp/slack-reacji-relay"}},
-    {"name": "repo: sophos-alert-relay (CureApp)", "description": "~/github/CureApp/sophos-alert-relay をホームにして新しいワークスペースを開く", "keywords": ["repo", "CureApp", "sophos-alert-relay"], "workspace": {"name": "sophos-alert-relay", "cwd": "~/github/CureApp/sophos-alert-relay"}},
-    {"name": "repo: zone-baseball (tyoshii)", "description": "~/github/tyoshii/zone-baseball をホームにして新しいワークスペースを開く", "keywords": ["repo", "tyoshii", "zone-baseball"], "workspace": {"name": "zone-baseball", "cwd": "~/github/tyoshii/zone-baseball"}},
-    // ---- END repo-commands ----
+    }
   ],
 
   // This file uses JSON with comments (JSONC).
